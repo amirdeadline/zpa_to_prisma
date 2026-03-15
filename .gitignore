@@ -1,0 +1,7 @@
+logs/
+outputs/
+docs/plans/
+zpa_config_results/
+Zscaler_Traffic_20260123.xlsx
+*.pyc
+__pycache__/
